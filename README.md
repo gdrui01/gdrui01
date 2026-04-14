@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Guillaume
 
-<!--
-**gdrui01/gdrui01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an ETH Zurich student building projects in machine learning, deep learning, and computer vision.
 
-Here are some ideas to get you started:
+On GitHub, I use this profile as a small portfolio of the projects that best represent my work. I’m especially interested in applied ML, model development, experimentation, and turning course or research work into clear, reproducible repositories.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+- [AML](https://github.com/gdrui01/AML)  
+  Portfolio-style repository for Advanced Machine Learning projects, including tabular regression and medical segmentation.
+
+- [Biases Oracle](https://github.com/Jeffateth/Biased_Oracle)  
+  Project focused on bias-related analysis and model behavior.
+
+- [ComputerVision2024](https://github.com/gdrui01/ComputerVision2024)  
+  Computer vision coursework and project work with practical implementations and experiments.
+
+- [DeepLearning](https://github.com/gdrui01/DeepLearning)  
+  Breaking Machine Translation in this project using RL
+
+## Background
+
+- ETH Zurich student
+- Experience working on a bachelor's thesis about automatic endometriosis detection
+- Interested in ML engineering, computer vision, and applied AI roles
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/guillaume-drui-62728020a/
