@@ -6,7 +6,7 @@ On GitHub, I use this profile as a small portfolio of the projects that best rep
 
 ## Selected projects
 
-- [AML](https://github.com/gdrui01/AML)  
+- [AML](https://github.com/gdrui01/AML_clean)  
   Portfolio-style repository for Advanced Machine Learning projects, including tabular regression and medical segmentation.
 
 - [Biases Oracle](https://github.com/Jeffateth/Biased_Oracle)  
